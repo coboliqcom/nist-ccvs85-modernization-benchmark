@@ -127,17 +127,14 @@ Synthesized modern ports and benchmark harnesses are provided by **[CobolIQ](htt
 ---
 
 <!-- DECODEIQ_MCP_CTA_START -->
-## Run Decode.IQ Locally in Your IDE (Air-Gapped Docker & MCP)
+---
 
-This repository was synthesized and verified by the **Decode.IQ / CobolIQ Deterministic CodeTruth Engine** - zero-LLM compiler synthesis with 100% execution parity and zero runtime lock-in.
+## Deploy Cobol.IQ on AWS Marketplace (100% Air-Gapped Container)
 
-Deploy the same deterministic engine locally inside **VS Code, Cursor, Claude Code, or Antigravity** via the **Model Context Protocol (MCP)**:
+Run the same deterministic **CodeTruth & MCP Engine** (52 tools, Streamable HTTP `0.0.0.0:8000/mcp` + CLI, zero telemetry, non-root Linux container) directly inside your private AWS VPC (Amazon ECS, EKS, Fargate, or self-managed Kubernetes):
 
-- **Legacy C / C++ -> Hardened Safe C:** In-place remediation of memory UB, signed-shift hazards, uninitialized stack allocations, and dangling frees.
-- **Legacy C / C++ -> 100% Safe Rust (#![forbid(unsafe_code)]) & Pure Safe Go:** Full project lifting with zero raw pointers.
-- **IBM i (AS/400) RPG III / IV / Free-Form -> Safe Rust or FastAPI:** One-command Linux migration (decodeiq move --rpg-directory ./src --for-run-linux --on-port=8888).
-- **Mainframe COBOL & Copybooks:** Deterministic parity audits, RAM layout inspection, formula lineage, and microservice generation.
-
-**Deployment:** 100% Air-Gapped Local Docker Container | Flat Monthly Team License (Unlimited Local Runs, Zero Token Costs)  
-**Portal & Enterprise Access:** [https://coboliq.com](https://coboliq.com) | Direct Engineering Contact: sales@coboliq.com
+- **AWS Marketplace Listing (Live):** [Cobol.IQ - COBOL & Mainframe MCP Engine for AI Agents and Humans](https://aws.amazon.com/marketplace/pp/prodview-bbumbkrkamxq4)
+- **Pricing:** `$1,000/month` flat subscription (unlimited usage, SCMP Standard Contract, billed directly on your AWS invoice — zero sales calls required)
+- **Compatible AI Agents:** Amazon Bedrock, Amazon Q Developer, Claude Code, Cursor, VS Code
+- **Docs & Enterprise Inquiries:** [coboliq.com](https://coboliq.com) | `sales@coboliq.com` | [AWS Seller Profile](https://aws.amazon.com/marketplace/seller-profile?id=seller-iwwiy7ilmdwok)
 <!-- DECODEIQ_MCP_CTA_END -->
